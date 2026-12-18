@@ -20,13 +20,13 @@ An interactive operations-analytics project for exploring service workload, reso
 
 **Monthly volume**
 
-![Monthly ticket volume](assets/monthly_volume_preview.jpg)
+![Monthly ticket volume](assets/monthly_volume_preview.svg)
 
 **Team workload**
 
-![Ticket workload by team](assets/team_workload_preview.jpg)
+![Ticket workload by team](assets/team_workload_preview.svg)
 
-Reference KPI and team scorecard outputs for the full included dataset are in `reports/`. The charts are static previews; the Streamlit app renders interactive versions.
+The preview illustrations show the types of views available; the Streamlit app renders the interactive charts and builds a filtered team scorecard at runtime. Rebuild the dataset with `python scripts/generate_sample_data.py`.
 
 ## Run locally
 
@@ -47,7 +47,7 @@ The app opens with `data/support_operations.csv`. To use another file, upload a 
 | Field | Meaning |
 |---|---|
 | `ticket_id` | Unique synthetic service-ticket identifier |
-| `created_at`, `resolved_at` | Ticket creation and resolution timestamps |
+| `created_at` | Ticket creation timestamp |
 | `team`, `channel` | Operating team and intake channel |
 | `priority` | Urgent, High, Medium or Low |
 | `status` | Open or Closed |
@@ -59,7 +59,7 @@ The app opens with `data/support_operations.csv`. To use another file, upload a 
 
 ## Example dashboard results (synthetic sample)
 
-For the included 700 records, the reference KPI output reports 578 closed tickets (82.6% resolution rate), 74.0% SLA compliance among resolved records, 23.25 average resolution hours and 3.85 average CSAT. The figures are generated from the synthetic file and are included to show how the dashboard calculations work—not as actual business results.
+The included 700-row dataset is synthetic. The app calculates the resolution rate, SLA compliance, average resolution time, first-response time and CSAT from the selected filter view. The displayed measures are derived from the bundled CSV, not actual business results.
 
 ## Metric definitions
 
