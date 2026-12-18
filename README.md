@@ -6,6 +6,11 @@ An interactive operations-analytics project for exploring service workload, reso
 
 > **Data note:** the included 700-row dataset is synthetic and generated for demonstration. It is not a real employer/client dataset and must not be used as an external benchmark.
 
+
+## Live demo
+
+[Open the deployed Streamlit application](https://trinitysege-business-operations-analytics-dashboard-app-mr5sjz.streamlit.app/)
+
 ## Features
 
 - CSV ingestion with basic schema, ID, date, priority and status validation.
