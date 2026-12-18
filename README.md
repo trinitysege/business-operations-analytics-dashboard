@@ -1,5 +1,8 @@
 # Business Operations Analytics Dashboard
 
+
+> **Portfolio directory:** [View the complete AI & Data Work Portfolio](https://github.com/trinitysege/python-data-annotation-validation-tool/blob/main/EMPLOYER_PORTFOLIO.md) for all 12 demonstrations, role mapping and live app links.
+
 [![Python CI](https://github.com/trinitysege/business-operations-analytics-dashboard/actions/workflows/ci.yml/badge.svg)](https://github.com/trinitysege/business-operations-analytics-dashboard/actions/workflows/ci.yml)
 
 An interactive operations-analytics project for exploring service workload, resolution performance, service-level compliance and customer satisfaction. It turns a ticket-level CSV into a filtered management dashboard and exportable team scorecard.
